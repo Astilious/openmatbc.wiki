@@ -6,11 +6,11 @@ in subtasks. Subtasks can be enabled or disabled at any point during an
 experiment.
 
 The built in subtasks are:
-- [System Monitoring](sysmon.md)
-- [Tracking](tracking.md)
-- [Collaborative Matching](collabmatch.md)
-- [Communication](comms.md)
-- [Resource Management](resman.md)
+- [System Monitoring](sysmon)
+- [Tracking](tracking)
+- [Collaborative Matching](collabmatch)
+- [Communication](comms)
+- [Resource Management](resman)
 
 New subtasks can be added to OpenMATBC simply by creating appropriate python
 files in the `Plugins` and `Helpers` directories. The existing subtasks can be

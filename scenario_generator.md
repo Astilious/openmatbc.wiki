@@ -5,7 +5,7 @@ process of creating scenarios appropriate for your experiments. The process of
 using the scenario generator is simple:
 1. Create a scenario generator file.
 2. Run the scenario generator.
-3. [Run your experiment](running.md) using the generated scenario file. 
+3. [Run your experiment](running) using the generated scenario file. 
 
 ## Create a Scenario Generator File
 
@@ -15,7 +15,7 @@ into a list of `[[segments]]`. Each `[[segments]]` entry is a block of time in
 the experiment. The `name` field is a unique identifier for the segment. The 
 `duration` field is the length of the segment in seconds. Each segment should 
 contain one or more `[[segments.tasks]]`. Each `[[segments.tasks]]` entry is an 
-[instruction](instruction.md), [survey](scales.md), or [subtask](subtasks.md) to
+[instruction](instruction), [survey](scales), or [subtask](subtasks) to
 be performed during the segment. See each of those pages for more information on
 how to they are defined.
 

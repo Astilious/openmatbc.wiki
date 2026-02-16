@@ -8,7 +8,7 @@ process for using OpenMATBC in an experiment is:
 4. Extract Experiment Results
 
 These steps are detailed farther below. In addition, installation instructions
-can be found [here](installation.md).
+can be found [here](installation).
 
 ## Determine Scenario Features
 
@@ -51,13 +51,13 @@ designed to interpolate between them in a roughly linear fashion.
 
 If you are not using the scenario generator, you will need to create every event
 that occurs during the experiment block yourself. Look at the detailed pages on
-the individual [subtasks](subtasks.md) for more information on how to do this.
+the individual [subtasks](subtasks) for more information on how to do this.
 
 ### Surveys
 
 OpenMATBC allows you to present surveys to participants. It is suggested you
 put surveys in their own blocks. Only likert scale surveys are supported at this
-time. See the [survey](survey.md) page for more information.
+time. See the [survey](survey) page for more information.
 
 ### Instructions
 
@@ -66,14 +66,14 @@ you put instructions in their own blocks. Instructions can include both text and
 images, can have minimum presentation duration after which participants press a 
 button to move on. Instructions can be used for literal instructions, or to 
 pause the task, either for breaks or other experimental manipulations. See the 
-[instruction](instruction.md) page for more information.
+[instruction](instruction) page for more information.
 
 ## Create a Scenario
 
 OpenMATBC can be used with or without the scenario generator, however, using
 the scenario generator is recommended unless your experiment requires something
 the scenario generator does not support. See the 
-[scenario generator](scenario_generator.md) page for details on how to write a 
+[scenario generator](scenario_generator) page for details on how to write a 
 scenario for the scenario generator, as well as how to use the scenario 
 generator.
 
@@ -85,7 +85,7 @@ by the scenario generator to get an idea of how to do this.
 ## Run the Experiment
 
 Details on how to launch an experiment in OpenMATBC are available 
-[here](running.md).
+[here](running).
 
 ## Extract Experiment Results
 
@@ -95,4 +95,4 @@ that occurred during the run. The log file format is not currently documented.
 The raw log files are somewhat human readable, but are too verbose to be easily
 used for analysis. OpenMATBC provides a tool to produce summary statistics from
 the raw log files. Details on how to use this tool are available 
-[here](summary_statistics.md).
+[here](summary_statistics).

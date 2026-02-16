@@ -1,6 +1,6 @@
 # Running Experiments
 
-Once you have [created a scenario](scenario_generator.md) you can run it as an
+Once you have [created a scenario](scenario_generator) you can run it as an
 experiment. The process for this is relatively simple. Just run the command:
 
 ```bash

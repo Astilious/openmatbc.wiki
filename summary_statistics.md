@@ -35,5 +35,5 @@ the following sections:
   generator.
 - `Performance Statistics`: The actual performance statistics. These vary for
   each subtask type, and are detailed in each subtask's 
-  [documentation](subtasks.md).
+  [documentation](subtasks).
 
