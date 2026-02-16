@@ -1,4 +1,4 @@
-# Resoucre Management Subtask
+# Resource Management Subtask
 
 The resource management subtask involves monitoring lights and gauges and
 responding to any failures that occur on them.
